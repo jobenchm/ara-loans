@@ -37,7 +37,7 @@ h1 em{color:var(--gold);font-style:italic}
 </main>
 <script>
 (function(){var a=document.getElementById('cta'),b=encodeURIComponent("Hi Ara, I saw your TikTok and I want to buy a home.");
-var ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+var ua=navigator.userAgent,ios=!/Android/i.test(ua)&&(/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1));
 a.href='sms:+19096411145'+(ios?'&':'?')+'body='+b;})();
 </script>
 </body></html>
