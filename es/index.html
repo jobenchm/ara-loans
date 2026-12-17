@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mándale un texto a Ara · Ara Loans</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--royal:#1E2A63;--gold:#E8C27A;--pink:#F6B3C8;--ink:#F7F3EA}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--royal);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:460px;margin:0 auto;min-height:100svh;display:flex;flex-direction:column;padding:20px 22px calc(24px + env(safe-area-inset-bottom))}
+.photo{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:1/1;max-height:42svh;width:100%;background:#2a376f}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.kicker{margin-top:20px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(30px,8.4vw,38px);line-height:1.08;margin-top:8px}
+h1 em{color:var(--gold);font-style:italic}
+.lead{margin-top:12px;font-size:15.5px;line-height:1.5;color:rgba(247,243,234,.86)}
+.cta{margin-top:22px;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:62px;border-radius:999px;background:var(--gold);color:var(--royal);font-weight:700;font-size:19px;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.28)}
+.cta:active{transform:scale(.98)}
+.cta svg{width:22px;height:22px}
+.note{margin-top:10px;font-size:13px;line-height:1.45;text-align:center;color:rgba(247,243,234,.7)}
+.meta{margin-top:auto;padding-top:26px;font-size:11px;line-height:1.6;color:rgba(247,243,234,.55);text-align:center}
+.meta .ca{color:var(--pink);font-weight:600;font-size:12px;margin-bottom:6px}
+.meta a{color:rgba(247,243,234,.75)}
+.switch{display:block;margin-top:14px;text-align:center;font-size:13px;color:var(--gold)}
+</style></head>
+<body><main>
+<div class="photo"><img src="../ara.jpg" alt="Ara Reyna" width="900" height="900"></div>
+<p class="kicker">Ara Reyna · Ara Loans</p>
+<h1>¿Quieres comprar casa? <em>Mándame un texto.</em></h1>
+<p class="lead">Soy prestamista hipotecaria y agente de bienes raíces con licencia en California. Escríbeme tus preguntas y te explico tus opciones para precalificar, en español o en inglés.</p>
+<a class="cta" id="cta" href="sms:+19096411145?&body=Hola%20Ara%2C%20vi%20tu%20TikTok%20y%20quiero%20comprar%20una%20casa."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/></svg>Mándale un texto a Ara</a>
+<p class="note">909-641-1145. Se abre tu app de mensajes con el texto ya escrito. Solo dale enviar.</p>
+<a class="switch" href="../en/">Prefer English?</a>
+<div class="meta"><p class="ca">Préstamos solo en California.</p><p>Arabelia Reyna, NMLS 304421 · CA DRE #02085963<br>Odyssey Mortgage Group Inc, NMLS 2343914 · DRE #02207091<br>Equal Housing Opportunity · Igualdad de oportunidades en la vivienda</p></div>
+</main>
+<script>
+(function(){var a=document.getElementById('cta'),b=encodeURIComponent("Hola Ara, vi tu TikTok y quiero comprar una casa.");
+var ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+a.href='sms:+19096411145'+(ios?'&':'?')+'body='+b;})();
+</script>
+</body></html>
